@@ -1,0 +1,19 @@
+{
+  "type": "function_call_output",
+  "id": "fco_01a29504-9dd5-7701-9f35-d7b4b77775fa",
+  "call_id": "call_6089bf89cb614c4db2ed231ed415ee66",
+  "output": [
+    {
+      "type": "input_text",
+      "text": "Script completed\nWall time 0.0 seconds\nOutput:\n"
+    },
+    {
+      "type": "input_text",
+      "text": "{\"content\":[{\"type\":\"text\",\"text\":\"Б-204\"}],\"structuredContent\":{\"result\":\"Б-204\"},\"isError\":false}"
+    }
+  ],
+  "internal_chat_message_metadata_passthrough": {
+    "turn_id": "01a29503-dc12-79d2-9574-9af46312772f",
+    "create_time": 1797796437.461832
+  }
+}
